@@ -153,7 +153,10 @@ export function getAvailableAiEngines(): AiEngineDescriptor[] {
       configured: activeNames.length > 0,
       isFreeTier: true,
       modelLabel: activeNames.length > 0 ? activeNames.join(' + ') : 'Aucun',
-      description: 'Sélection automatique du moteur IA le plus rapide disponible',
+      description:
+        activeNames.length > 0
+          ? 'Sélection automatique du moteur IA le plus rapide disponible'
+          : 'Aucun moteur IA activé sur cet hébergement (ajoutez GEMINI_API_KEY dans les variables d’environnement du serveur).',
     },
     {
       id: 'gemini',
@@ -162,7 +165,9 @@ export function getAvailableAiEngines(): AiEngineDescriptor[] {
       configured: hasGemini,
       isFreeTier: true,
       modelLabel: 'Gemini Helium / Flash Lite',
-      description: 'Analyse rapide Google Gemini (parallélisée anti-délai)',
+      description: hasGemini
+        ? 'Analyse rapide Google Gemini (parallélisée anti-délai)'
+        : 'Clé GEMINI_API_KEY manquante sur ce serveur (Paramètres > Secrets ou variables d’environnement).',
     },
     {
       id: 'claude',

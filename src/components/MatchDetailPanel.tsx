@@ -1707,13 +1707,16 @@ export function MatchDetailPanel({
                   <p className="text-[11px] text-amber-700 dark:text-amber-300/90">
                     {activeEngineInfo.description}
                   </p>
-                  <button
-                    type="button"
-                    onClick={() => handleSelectEngine('auto')}
-                    className="text-[11px] font-semibold text-blue-600 dark:text-sky-400 hover:underline whitespace-nowrap"
-                  >
-                    Utiliser IA Gratuit (Actif)
-                  </button>
+                  {activeEngineInfo.id !== 'auto' &&
+                    aiEngines.some((e) => e.id === 'auto' && e.configured) && (
+                      <button
+                        type="button"
+                        onClick={() => handleSelectEngine('auto')}
+                        className="text-[11px] font-semibold text-blue-600 dark:text-sky-400 hover:underline whitespace-nowrap"
+                      >
+                        Utiliser IA Gratuit (Actif)
+                      </button>
+                    )}
                 </div>
               )}
             </div>

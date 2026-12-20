@@ -309,6 +309,13 @@
         999999002
       ],
       "basketballMatchIds": []
+    },
+    "anon:test-ai-check": {
+      "dateKey": "2026-12-20",
+      "footballMatchIds": [
+        781192536
+      ],
+      "basketballMatchIds": []
     }
   },
   "autoSignals": {
@@ -2982,6 +2989,230 @@
           "rationale": "Elche vs Espanyol présente un Over 2.5 très probable coté à 1.69."
         }
       ]
+    },
+    "2026-12-20": {
+      "packVersion": 2,
+      "dateKey": "2026-12-20",
+      "releaseHourLabel": "10:30",
+      "publishedAt": "2026-12-20T11:26:48.986Z",
+      "sourceCount": 28,
+      "fifaSourceCount": 14,
+      "exactScoreMatches": [
+        {
+          "matchId": 777074198,
+          "league": "Angleterre. Premier League",
+          "homeTeam": "Brighton & Hove Albion",
+          "awayTeam": "Ipswich Town",
+          "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/2026.png",
+          "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/2050.png",
+          "kickoffUnix": 1797775200,
+          "primaryScore": "2 - 0",
+          "primaryOdds": 6.5,
+          "primaryConfidence": 78,
+          "secondaryScore": "3 - 1",
+          "secondaryOdds": 10.5,
+          "secondaryConfidence": 64,
+          "overallConfidence": 86,
+          "rationale": "Brighton possède une nette supériorité offensive à domicile face à Ipswich Town (cote 1.319). Une victoire maîtrisée avec deux buts d'écart est le scénario le plus cohérent."
+        },
+        {
+          "matchId": 777431056,
+          "league": "Italie. Série A",
+          "homeTeam": "Venise FC",
+          "awayTeam": "Monza 1912",
+          "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/72e0fd71efa06231900f7a18d42fc5b1.png",
+          "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/2f0d1152e896d9ead623347d79dd9e59.png",
+          "kickoffUnix": 1797775200,
+          "primaryScore": "1 - 1",
+          "primaryOdds": 6.2,
+          "primaryConfidence": 72,
+          "secondaryScore": "2 - 1",
+          "secondaryOdds": 8.8,
+          "secondaryConfidence": 62,
+          "overallConfidence": 80,
+          "rationale": "Duel équilibré en Série A entre Venise et Monza avec un léger avantage au +2.5 buts (1.84). Un partage des points avec buts ou une courte victoire locale est privilégié."
+        },
+        {
+          "matchId": 779394848,
+          "league": "Italie. Série B",
+          "homeTeam": "Catanzaro 1929",
+          "awayTeam": "A.S.D. Atletico Arezzo",
+          "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/1996f7b5b38a7be05d474bed04e27fbe.png",
+          "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/15848394b932b51461177d3474d178b3.png",
+          "kickoffUnix": 1797775200,
+          "primaryScore": "2 - 0",
+          "primaryOdds": 7,
+          "primaryConfidence": 74,
+          "secondaryScore": "2 - 1",
+          "secondaryOdds": 7.8,
+          "secondaryConfidence": 66,
+          "overallConfidence": 82,
+          "rationale": "Catanzaro (cote 1.71) part favori face à Atletico Arezzo en Série B. Sa solidité à domicile favorise une victoire propre par un ou deux buts d'écart."
+        }
+      ],
+      "firstHalfExactMatches": [
+        {
+          "matchId": 779462057,
+          "league": "Angleterre. Premier League",
+          "homeTeam": "Nottingham Forest",
+          "awayTeam": "Everton",
+          "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/449f7ee435140e62e75fb7268da87d8e.png",
+          "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/1992.png",
+          "kickoffUnix": 1797775200,
+          "exactScore": "0 - 0",
+          "altScore": "1 - 0",
+          "odds": 2.65,
+          "confidence": 82,
+          "rationale": "Match très fermé attendu entre Nottingham Forest et Everton (-2.5 buts à 1.793). Les deux équipes privilégient la prudence défensive en première période."
+        },
+        {
+          "matchId": 777431050,
+          "league": "Italie. Série A",
+          "homeTeam": "Torino",
+          "awayTeam": "Cagliari Calcio",
+          "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/3552.png",
+          "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/3546.png",
+          "kickoffUnix": 1797775200,
+          "exactScore": "0 - 0",
+          "altScore": "1 - 0",
+          "odds": 2.55,
+          "confidence": 80,
+          "rationale": "Torino et Cagliari affichent une forte tendance under (-2.5 buts à 1.801). Une première mi-temps tactique et peu rythmée favorise le score nul et vierge à la pause."
+        }
+      ],
+      "topFiveMatches": [
+        {
+          "matchId": 777066106,
+          "league": "Angleterre. Premier League",
+          "homeTeam": "Sunderland",
+          "awayTeam": "Crystal Palace",
+          "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/2004.png",
+          "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/2020.png",
+          "kickoffUnix": 1797775200,
+          "marketCategory": "Total Buts",
+          "selection": "Moins de 2.5 buts",
+          "odds": 1.81,
+          "confidence": 84,
+          "rationale": "Sunderland vs Crystal Palace s'annonce disputé et fermé au milieu de terrain, avec une cote attractive pour un match à faible score."
+        },
+        {
+          "matchId": 779599008,
+          "league": "Angleterre. Femmes's Super League",
+          "homeTeam": "West Ham United (Femmes)",
+          "awayTeam": "Birmingham City (Femmes)",
+          "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/382765.png",
+          "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/23973.png",
+          "kickoffUnix": 1797775200,
+          "marketCategory": "1X2",
+          "selection": "Victoire West Ham United (Femmes)",
+          "odds": 1.76,
+          "confidence": 85,
+          "rationale": "Avantage domicile net pour West Ham face à Birmingham City en Women's Super League, avec une cote parfaitement calibrée."
+        },
+        {
+          "matchId": 780527271,
+          "league": "Italie. Campionato Nazionale Primavera",
+          "homeTeam": "Como U20",
+          "awayTeam": "Monza U20",
+          "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/18ca38bfa3c4dadc9166b3aada097166.png",
+          "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/1059505.png",
+          "kickoffUnix": 1797775200,
+          "marketCategory": "Total Buts",
+          "selection": "Plus de 2.5 buts",
+          "odds": 1.54,
+          "confidence": 88,
+          "rationale": "Les rencontres Primavera entre Como U20 et Monza U20 sont traditionnellement très ouvertes et prolifiques en occasions."
+        },
+        {
+          "matchId": 780618147,
+          "league": "Championnat de Saint-Marin. Campionato Sammarinese",
+          "homeTeam": "Folgore Falciano Calcio",
+          "awayTeam": "Domagnano",
+          "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/4706.png",
+          "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/a112caa11055c6524a5e4e2f68229160.png",
+          "kickoffUnix": 1797775200,
+          "marketCategory": "1X2",
+          "selection": "Victoire Folgore Falciano Calcio",
+          "odds": 1.57,
+          "confidence": 86,
+          "rationale": "Folgore Falciano Calcio domine clairement Domagnano sur le papier dans le championnat de Saint-Marin."
+        },
+        {
+          "matchId": 781017457,
+          "league": "Angleterre. Coupe de la Ligue nationale. Femmes",
+          "homeTeam": "Stoke City (femmes)",
+          "awayTeam": "Rugby Borough (Femmes)",
+          "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/cb0c2920219d255ee860a78f952193d8.png",
+          "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/f10c6d2c18e98c3e758a626e903faee1.png",
+          "kickoffUnix": 1797775200,
+          "marketCategory": "Total Buts",
+          "selection": "Plus de 2.5 buts",
+          "odds": 1.61,
+          "confidence": 83,
+          "rationale": "Opposition rythmée en Coupe de la Ligue nationale féminine entre Stoke City et Rugby Borough avec un potentiel offensif élevé."
+        }
+      ],
+      "safePick": {
+        "matchId": 779320312,
+        "league": "Championnat du Portugal. Segunda Liga",
+        "homeTeam": "Leixões",
+        "awayTeam": "Farense",
+        "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/4528.png",
+        "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/29639.png",
+        "kickoffUnix": 1797775200,
+        "marketCategory": "Total Buts",
+        "selection": "Moins de 2.5 buts",
+        "odds": 1.75,
+        "confidence": 90,
+        "rationale": "Leixões vs Farense en Segunda Liga portugaise présente un profil très fermé où les défenses prennent souvent le dessus sur les attaques."
+      },
+      "fifaUpcomingMatches": [
+        {
+          "matchId": 781176661,
+          "league": "FC 26. Championship d'Angleterre",
+          "homeTeam": "Wolverhampton Wanderers",
+          "awayTeam": "Arsenal",
+          "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/6d4685c43e15d591732b168a04e29fda.png",
+          "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/251219.png",
+          "kickoffUnix": 1797766200,
+          "marketCategory": "Total Buts",
+          "selection": "Plus de 2.5 buts",
+          "exactScore": "1 - 3",
+          "odds": 1.65,
+          "confidence": 86,
+          "rationale": "Arsenal est largement favori face à Wolverhampton (1.392) sur FC 26, avec un volume offensif suffisant pour dépasser les 2.5 buts."
+        },
+        {
+          "matchId": 781046060,
+          "league": "Virtual eComp. Premier League",
+          "homeTeam": "Chelsea (virtual_3)",
+          "awayTeam": "Arsenal (virtual_1)",
+          "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/bf1f9f53cfad1cf624b2f31f3fd2fe9b.png",
+          "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/6b0e6765886491087c1b10ed718d1618.png",
+          "kickoffUnix": 1797766200,
+          "marketCategory": "Total Buts",
+          "selection": "Plus de 2.5 buts",
+          "exactScore": "2 - 1",
+          "odds": 1.77,
+          "confidence": 84,
+          "rationale": "Derby virtuel entre Chelsea et Arsenal habituellement ouvert et riche en transitions rapides."
+        },
+        {
+          "matchId": 781182707,
+          "league": "FC 26. eSports Battle. Bundesliga",
+          "homeTeam": "Eintracht Frankfurt (dor1an)",
+          "awayTeam": "VfB Stuttgart (A1ose)",
+          "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/ad28927819416c7f90201174f5eb133e.png",
+          "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/dbd9527d1a81c875768ad7be3483b45b.png",
+          "kickoffUnix": 1797766200,
+          "marketCategory": "1X2",
+          "selection": "Victoire VfB Stuttgart (A1ose)",
+          "exactScore": "1 - 3",
+          "odds": 1.84,
+          "confidence": 82,
+          "rationale": "A1ose dispose d'un net avantage de cote (1.84 contre 2.93) face à dor1an dans ce duel FC 26 eSports Battle Bundesliga."
+        }
+      ]
     }
   },
   "vipHistoryEntries": {
@@ -4164,6 +4395,388 @@
       "publishedAt": "2026-12-19T11:15:49.423Z",
       "settledAt": "2026-12-19T12:03:28.540Z",
       "halfTimeScore": "1 - 1"
+    },
+    "2026-12-20:free:1:777018360": {
+      "id": "2026-12-20:free:1:777018360",
+      "dateKey": "2026-12-20",
+      "matchId": 777018360,
+      "sportId": 1,
+      "category": "free",
+      "categoryLabel": "Gratuit · Football",
+      "league": "Championnat d'Écosse. Première Ligue",
+      "homeTeam": "Aberdeen FC",
+      "awayTeam": "Celtic",
+      "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/bcd300a172aa37f424343b61f5b9cd8b.png",
+      "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/c71d9a2f4207e7cff07ced63a2f5b196.png",
+      "kickoffUnix": 1797768000,
+      "marketCategory": "1X2",
+      "selection": "Celtic (2)",
+      "odds": 1.45,
+      "confidence": 82,
+      "status": "pending",
+      "finalScore": "",
+      "publishedAt": "2026-12-20T11:26:40.199Z",
+      "settledAt": null
+    },
+    "2026-12-20:free:1:777028974": {
+      "id": "2026-12-20:free:1:777028974",
+      "dateKey": "2026-12-20",
+      "matchId": 777028974,
+      "sportId": 1,
+      "category": "free",
+      "categoryLabel": "Gratuit · Football",
+      "league": "Angleterre. National League",
+      "homeTeam": "Halifax Town",
+      "awayTeam": "Solihull Moors",
+      "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/2198.png",
+      "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/87756f1c517ff92fe4182b7b9a36c38f.png",
+      "kickoffUnix": 1797768000,
+      "marketCategory": "1X2",
+      "selection": "Halifax Town (1)",
+      "odds": 1.5,
+      "confidence": 78,
+      "status": "pending",
+      "finalScore": "",
+      "publishedAt": "2026-12-20T11:26:40.199Z",
+      "settledAt": null
+    },
+    "2026-12-20:free:3:781080632": {
+      "id": "2026-12-20:free:3:781080632",
+      "dateKey": "2026-12-20",
+      "matchId": 781080632,
+      "sportId": 3,
+      "category": "free",
+      "categoryLabel": "Gratuit · Basketball",
+      "league": "Ligue adriatique",
+      "homeTeam": "Crvena Zvezda",
+      "awayTeam": "FMP",
+      "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/5073eee9a41d060fe913979aadc4e703.png",
+      "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/eb7eea7b6f103ea19d5abb15afdd6bbe.png",
+      "kickoffUnix": 1797768000,
+      "marketCategory": "Total Points",
+      "selection": "Moins de 173.5",
+      "odds": 1.87,
+      "confidence": 74,
+      "status": "pending",
+      "finalScore": "",
+      "publishedAt": "2026-12-20T11:26:40.199Z",
+      "settledAt": null
+    },
+    "2026-12-20:safe:779320312": {
+      "id": "2026-12-20:safe:779320312",
+      "dateKey": "2026-12-20",
+      "matchId": 779320312,
+      "sportId": 1,
+      "category": "safe",
+      "categoryLabel": "Safe ⭐️",
+      "league": "Championnat du Portugal. Segunda Liga",
+      "homeTeam": "Leixões",
+      "awayTeam": "Farense",
+      "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/4528.png",
+      "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/29639.png",
+      "kickoffUnix": 1797775200,
+      "marketCategory": "Total Buts",
+      "selection": "Moins de 2.5 buts",
+      "odds": 1.75,
+      "confidence": 90,
+      "status": "pending",
+      "finalScore": "",
+      "publishedAt": "2026-12-20T11:26:48.986Z",
+      "settledAt": null
+    },
+    "2026-12-20:exact:777074198": {
+      "id": "2026-12-20:exact:777074198",
+      "dateKey": "2026-12-20",
+      "matchId": 777074198,
+      "sportId": 1,
+      "category": "exact",
+      "categoryLabel": "Score Exact",
+      "league": "Angleterre. Premier League",
+      "homeTeam": "Brighton & Hove Albion",
+      "awayTeam": "Ipswich Town",
+      "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/2026.png",
+      "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/2050.png",
+      "kickoffUnix": 1797775200,
+      "marketCategory": "Score Exact",
+      "selection": "2 - 0",
+      "secondarySelection": "3 - 1",
+      "odds": 6.5,
+      "confidence": 86,
+      "status": "pending",
+      "finalScore": "",
+      "publishedAt": "2026-12-20T11:26:48.986Z",
+      "settledAt": null
+    },
+    "2026-12-20:exact:777431056": {
+      "id": "2026-12-20:exact:777431056",
+      "dateKey": "2026-12-20",
+      "matchId": 777431056,
+      "sportId": 1,
+      "category": "exact",
+      "categoryLabel": "Score Exact",
+      "league": "Italie. Série A",
+      "homeTeam": "Venise FC",
+      "awayTeam": "Monza 1912",
+      "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/72e0fd71efa06231900f7a18d42fc5b1.png",
+      "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/2f0d1152e896d9ead623347d79dd9e59.png",
+      "kickoffUnix": 1797775200,
+      "marketCategory": "Score Exact",
+      "selection": "1 - 1",
+      "secondarySelection": "2 - 1",
+      "odds": 6.2,
+      "confidence": 80,
+      "status": "pending",
+      "finalScore": "",
+      "publishedAt": "2026-12-20T11:26:48.986Z",
+      "settledAt": null
+    },
+    "2026-12-20:exact:779394848": {
+      "id": "2026-12-20:exact:779394848",
+      "dateKey": "2026-12-20",
+      "matchId": 779394848,
+      "sportId": 1,
+      "category": "exact",
+      "categoryLabel": "Score Exact",
+      "league": "Italie. Série B",
+      "homeTeam": "Catanzaro 1929",
+      "awayTeam": "A.S.D. Atletico Arezzo",
+      "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/1996f7b5b38a7be05d474bed04e27fbe.png",
+      "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/15848394b932b51461177d3474d178b3.png",
+      "kickoffUnix": 1797775200,
+      "marketCategory": "Score Exact",
+      "selection": "2 - 0",
+      "secondarySelection": "2 - 1",
+      "odds": 7,
+      "confidence": 82,
+      "status": "pending",
+      "finalScore": "",
+      "publishedAt": "2026-12-20T11:26:48.986Z",
+      "settledAt": null
+    },
+    "2026-12-20:first_half:779462057": {
+      "id": "2026-12-20:first_half:779462057",
+      "dateKey": "2026-12-20",
+      "matchId": 779462057,
+      "sportId": 1,
+      "category": "first_half",
+      "categoryLabel": "1ère MT Score Exact",
+      "league": "Angleterre. Premier League",
+      "homeTeam": "Nottingham Forest",
+      "awayTeam": "Everton",
+      "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/449f7ee435140e62e75fb7268da87d8e.png",
+      "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/1992.png",
+      "kickoffUnix": 1797775200,
+      "marketCategory": "1ère Mi-temps Score Exact",
+      "selection": "0 - 0",
+      "secondarySelection": "1 - 0",
+      "odds": 2.65,
+      "confidence": 82,
+      "status": "pending",
+      "finalScore": "",
+      "publishedAt": "2026-12-20T11:26:48.986Z",
+      "settledAt": null
+    },
+    "2026-12-20:first_half:777431050": {
+      "id": "2026-12-20:first_half:777431050",
+      "dateKey": "2026-12-20",
+      "matchId": 777431050,
+      "sportId": 1,
+      "category": "first_half",
+      "categoryLabel": "1ère MT Score Exact",
+      "league": "Italie. Série A",
+      "homeTeam": "Torino",
+      "awayTeam": "Cagliari Calcio",
+      "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/3552.png",
+      "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/3546.png",
+      "kickoffUnix": 1797775200,
+      "marketCategory": "1ère Mi-temps Score Exact",
+      "selection": "0 - 0",
+      "secondarySelection": "1 - 0",
+      "odds": 2.55,
+      "confidence": 80,
+      "status": "pending",
+      "finalScore": "",
+      "publishedAt": "2026-12-20T11:26:48.986Z",
+      "settledAt": null
+    },
+    "2026-12-20:top5:777066106": {
+      "id": "2026-12-20:top5:777066106",
+      "dateKey": "2026-12-20",
+      "matchId": 777066106,
+      "sportId": 1,
+      "category": "top5",
+      "categoryLabel": "Top 5 VIP",
+      "league": "Angleterre. Premier League",
+      "homeTeam": "Sunderland",
+      "awayTeam": "Crystal Palace",
+      "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/2004.png",
+      "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/2020.png",
+      "kickoffUnix": 1797775200,
+      "marketCategory": "Total Buts",
+      "selection": "Moins de 2.5 buts",
+      "odds": 1.81,
+      "confidence": 84,
+      "status": "pending",
+      "finalScore": "",
+      "publishedAt": "2026-12-20T11:26:48.986Z",
+      "settledAt": null
+    },
+    "2026-12-20:top5:779599008": {
+      "id": "2026-12-20:top5:779599008",
+      "dateKey": "2026-12-20",
+      "matchId": 779599008,
+      "sportId": 1,
+      "category": "top5",
+      "categoryLabel": "Top 5 VIP",
+      "league": "Angleterre. Femmes's Super League",
+      "homeTeam": "West Ham United (Femmes)",
+      "awayTeam": "Birmingham City (Femmes)",
+      "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/382765.png",
+      "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/23973.png",
+      "kickoffUnix": 1797775200,
+      "marketCategory": "1X2",
+      "selection": "Victoire West Ham United (Femmes)",
+      "odds": 1.76,
+      "confidence": 85,
+      "status": "pending",
+      "finalScore": "",
+      "publishedAt": "2026-12-20T11:26:48.986Z",
+      "settledAt": null
+    },
+    "2026-12-20:top5:780527271": {
+      "id": "2026-12-20:top5:780527271",
+      "dateKey": "2026-12-20",
+      "matchId": 780527271,
+      "sportId": 1,
+      "category": "top5",
+      "categoryLabel": "Top 5 VIP",
+      "league": "Italie. Campionato Nazionale Primavera",
+      "homeTeam": "Como U20",
+      "awayTeam": "Monza U20",
+      "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/18ca38bfa3c4dadc9166b3aada097166.png",
+      "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/1059505.png",
+      "kickoffUnix": 1797775200,
+      "marketCategory": "Total Buts",
+      "selection": "Plus de 2.5 buts",
+      "odds": 1.54,
+      "confidence": 88,
+      "status": "pending",
+      "finalScore": "",
+      "publishedAt": "2026-12-20T11:26:48.986Z",
+      "settledAt": null
+    },
+    "2026-12-20:top5:780618147": {
+      "id": "2026-12-20:top5:780618147",
+      "dateKey": "2026-12-20",
+      "matchId": 780618147,
+      "sportId": 1,
+      "category": "top5",
+      "categoryLabel": "Top 5 VIP",
+      "league": "Championnat de Saint-Marin. Campionato Sammarinese",
+      "homeTeam": "Folgore Falciano Calcio",
+      "awayTeam": "Domagnano",
+      "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/4706.png",
+      "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/a112caa11055c6524a5e4e2f68229160.png",
+      "kickoffUnix": 1797775200,
+      "marketCategory": "1X2",
+      "selection": "Victoire Folgore Falciano Calcio",
+      "odds": 1.57,
+      "confidence": 86,
+      "status": "pending",
+      "finalScore": "",
+      "publishedAt": "2026-12-20T11:26:48.986Z",
+      "settledAt": null
+    },
+    "2026-12-20:top5:781017457": {
+      "id": "2026-12-20:top5:781017457",
+      "dateKey": "2026-12-20",
+      "matchId": 781017457,
+      "sportId": 1,
+      "category": "top5",
+      "categoryLabel": "Top 5 VIP",
+      "league": "Angleterre. Coupe de la Ligue nationale. Femmes",
+      "homeTeam": "Stoke City (femmes)",
+      "awayTeam": "Rugby Borough (Femmes)",
+      "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/cb0c2920219d255ee860a78f952193d8.png",
+      "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/f10c6d2c18e98c3e758a626e903faee1.png",
+      "kickoffUnix": 1797775200,
+      "marketCategory": "Total Buts",
+      "selection": "Plus de 2.5 buts",
+      "odds": 1.61,
+      "confidence": 83,
+      "status": "pending",
+      "finalScore": "",
+      "publishedAt": "2026-12-20T11:26:48.986Z",
+      "settledAt": null
+    },
+    "2026-12-20:fifa:781176661": {
+      "id": "2026-12-20:fifa:781176661",
+      "dateKey": "2026-12-20",
+      "matchId": 781176661,
+      "sportId": 85,
+      "category": "fifa",
+      "categoryLabel": "FIFA Virtuel",
+      "league": "FC 26. Championship d'Angleterre",
+      "homeTeam": "Wolverhampton Wanderers",
+      "awayTeam": "Arsenal",
+      "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/6d4685c43e15d591732b168a04e29fda.png",
+      "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/251219.png",
+      "kickoffUnix": 1797766200,
+      "marketCategory": "Total Buts",
+      "selection": "Plus de 2.5 buts",
+      "secondarySelection": "1 - 3",
+      "odds": 1.65,
+      "confidence": 86,
+      "status": "pending",
+      "finalScore": "",
+      "publishedAt": "2026-12-20T11:26:48.986Z",
+      "settledAt": null
+    },
+    "2026-12-20:fifa:781046060": {
+      "id": "2026-12-20:fifa:781046060",
+      "dateKey": "2026-12-20",
+      "matchId": 781046060,
+      "sportId": 85,
+      "category": "fifa",
+      "categoryLabel": "FIFA Virtuel",
+      "league": "Virtual eComp. Premier League",
+      "homeTeam": "Chelsea (virtual_3)",
+      "awayTeam": "Arsenal (virtual_1)",
+      "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/bf1f9f53cfad1cf624b2f31f3fd2fe9b.png",
+      "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/6b0e6765886491087c1b10ed718d1618.png",
+      "kickoffUnix": 1797766200,
+      "marketCategory": "Total Buts",
+      "selection": "Plus de 2.5 buts",
+      "secondarySelection": "2 - 1",
+      "odds": 1.77,
+      "confidence": 84,
+      "status": "pending",
+      "finalScore": "",
+      "publishedAt": "2026-12-20T11:26:48.986Z",
+      "settledAt": null
+    },
+    "2026-12-20:fifa:781182707": {
+      "id": "2026-12-20:fifa:781182707",
+      "dateKey": "2026-12-20",
+      "matchId": 781182707,
+      "sportId": 85,
+      "category": "fifa",
+      "categoryLabel": "FIFA Virtuel",
+      "league": "FC 26. eSports Battle. Bundesliga",
+      "homeTeam": "Eintracht Frankfurt (dor1an)",
+      "awayTeam": "VfB Stuttgart (A1ose)",
+      "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/ad28927819416c7f90201174f5eb133e.png",
+      "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/dbd9527d1a81c875768ad7be3483b45b.png",
+      "kickoffUnix": 1797766200,
+      "marketCategory": "1X2",
+      "selection": "Victoire VfB Stuttgart (A1ose)",
+      "secondarySelection": "1 - 3",
+      "odds": 1.84,
+      "confidence": 82,
+      "status": "pending",
+      "finalScore": "",
+      "publishedAt": "2026-12-20T11:26:48.986Z",
+      "settledAt": null
     }
   },
   "freeDailyPicks": {
@@ -5741,6 +6354,554 @@
               "T": 3654,
               "C": 17,
               "CV": "17",
+              "G": 2766
+            }
+          ]
+        }
+      }
+    },
+    "2026-12-20": {
+      "version": 1,
+      "dateKey": "2026-12-20",
+      "generatedAt": "2026-12-20T11:26:40.199Z",
+      "footballPicks": [
+        {
+          "matchId": 777018360,
+          "sportId": 1,
+          "sportLabel": "Football",
+          "league": "Championnat d'Écosse. Première Ligue",
+          "homeTeam": "Aberdeen FC",
+          "awayTeam": "Celtic",
+          "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/bcd300a172aa37f424343b61f5b9cd8b.png",
+          "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/c71d9a2f4207e7cff07ced63a2f5b196.png",
+          "homeImages": [
+            "bcd300a172aa37f424343b61f5b9cd8b.png"
+          ],
+          "awayImages": [
+            "c71d9a2f4207e7cff07ced63a2f5b196.png"
+          ],
+          "kickoffUnix": 1797768000,
+          "isLive": false,
+          "marketCategory": "1X2",
+          "selection": "Celtic (2)",
+          "odds": 1.45,
+          "confidence": 82,
+          "rationale": "Le Celtic domine historiquement et statistiquement le championnat d'Écosse. Face à Aberdeen FC, la supériorité technique et la régularité offensive du Celtic offrent une cote très solide et sécurisante.",
+          "rawMatch": {
+            "I": 777018360,
+            "SI": 1,
+            "SN": "Football",
+            "L": "Championnat d'Écosse. Première Ligue",
+            "LE": "Scotland. Premier League",
+            "O1": "Aberdeen FC",
+            "O2": "Celtic",
+            "O1E": "Aberdeen",
+            "O2E": "Celtic",
+            "O1IMG": [
+              "bcd300a172aa37f424343b61f5b9cd8b.png"
+            ],
+            "O2IMG": [
+              "c71d9a2f4207e7cff07ced63a2f5b196.png"
+            ],
+            "S": 1797768000,
+            "WP": {
+              "P1": 0.16,
+              "P2": 0.64,
+              "PX": 0.2
+            },
+            "E": [
+              {
+                "T": 6,
+                "C": 1.105,
+                "CV": "1.105",
+                "G": 8
+              },
+              {
+                "T": 5,
+                "C": 1.158,
+                "CV": "1.158",
+                "G": 8
+              },
+              {
+                "T": 11,
+                "P": 0.5,
+                "C": 1.39,
+                "CV": "1.39",
+                "G": 15,
+                "CE": 1
+              },
+              {
+                "T": 3,
+                "C": 1.45,
+                "CV": "1.45",
+                "G": 1
+              },
+              {
+                "T": 180,
+                "C": 1.55,
+                "CV": "1.55",
+                "G": 19
+              },
+              {
+                "T": 7,
+                "P": 1.5,
+                "C": 1.61,
+                "CV": "1.61",
+                "G": 2,
+                "CE": 1
+              },
+              {
+                "T": 14,
+                "P": 2.5,
+                "C": 1.64,
+                "CV": "1.64",
+                "G": 62,
+                "CE": 1
+              },
+              {
+                "T": 10,
+                "P": 3.5,
+                "C": 1.7,
+                "CV": "1.7",
+                "G": 17,
+                "CE": 1
+              },
+              {
+                "T": 3829,
+                "P": 1.25,
+                "C": 1.79,
+                "CV": "1.79",
+                "G": 2854,
+                "CE": 1
+              },
+              {
+                "T": 3827,
+                "P": 3.25,
+                "C": 1.83,
+                "CV": "1.83",
+                "G": 99,
+                "CE": 1
+              },
+              {
+                "T": 3828,
+                "P": 3.25,
+                "C": 1.83,
+                "CV": "1.83",
+                "G": 99,
+                "CE": 1
+              },
+              {
+                "T": 3830,
+                "P": -1.25,
+                "C": 1.86,
+                "CV": "1.86",
+                "G": 2854,
+                "CE": 1
+              },
+              {
+                "T": 8,
+                "P": -1.5,
+                "C": 2.07,
+                "CV": "2.07",
+                "G": 2,
+                "CE": 1
+              },
+              {
+                "T": 9,
+                "P": 3.5,
+                "C": 2.08,
+                "CV": "2.08",
+                "G": 17,
+                "CE": 1
+              },
+              {
+                "T": 13,
+                "P": 2.5,
+                "C": 2.11,
+                "CV": "2.11",
+                "G": 62,
+                "CE": 1
+              },
+              {
+                "T": 181,
+                "C": 2.297,
+                "CV": "2.297",
+                "G": 19
+              },
+              {
+                "T": 12,
+                "P": 0.5,
+                "C": 2.625,
+                "CV": "2.625",
+                "G": 15,
+                "CE": 1
+              },
+              {
+                "T": 4,
+                "C": 2.64,
+                "CV": "2.64",
+                "G": 8
+              },
+              {
+                "T": 2,
+                "C": 4.75,
+                "CV": "4.75",
+                "G": 1
+              },
+              {
+                "T": 1,
+                "C": 5.91,
+                "CV": "5.91",
+                "G": 1
+              }
+            ]
+          }
+        },
+        {
+          "matchId": 777028974,
+          "sportId": 1,
+          "sportLabel": "Football",
+          "league": "Angleterre. National League",
+          "homeTeam": "Halifax Town",
+          "awayTeam": "Solihull Moors",
+          "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/2198.png",
+          "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/87756f1c517ff92fe4182b7b9a36c38f.png",
+          "homeImages": [
+            "2198.png"
+          ],
+          "awayImages": [
+            "87756f1c517ff92fe4182b7b9a36c38f.png"
+          ],
+          "kickoffUnix": 1797768000,
+          "isLive": false,
+          "marketCategory": "1X2",
+          "selection": "Halifax Town (1)",
+          "odds": 1.5,
+          "confidence": 78,
+          "rationale": "Halifax Town reçoit Solihull Moors avec un avantage net à domicile. Les cotes reflètent une confiance marquée du marché pour une victoire locale dans cette rencontre de National League.",
+          "rawMatch": {
+            "I": 777028974,
+            "SI": 1,
+            "SN": "Football",
+            "L": "Angleterre. National League",
+            "LE": "England. National League",
+            "O1": "Halifax Town",
+            "O2": "Solihull Moors",
+            "O1E": "Halifax Town",
+            "O2E": "Solihull Moors",
+            "O1IMG": [
+              "2198.png"
+            ],
+            "O2IMG": [
+              "87756f1c517ff92fe4182b7b9a36c38f.png"
+            ],
+            "S": 1797768000,
+            "WP": {
+              "P1": 0.6,
+              "P2": 0.18,
+              "PX": 0.22
+            },
+            "E": [
+              {
+                "T": 4,
+                "C": 1.095,
+                "CV": "1.095",
+                "G": 8
+              },
+              {
+                "T": 5,
+                "C": 1.145,
+                "CV": "1.145",
+                "G": 8
+              },
+              {
+                "T": 13,
+                "P": 0.5,
+                "C": 1.36,
+                "CV": "1.36",
+                "G": 62,
+                "CE": 1
+              },
+              {
+                "T": 8,
+                "P": 1.5,
+                "C": 1.47,
+                "CV": "1.47",
+                "G": 2,
+                "CE": 1
+              },
+              {
+                "T": 12,
+                "P": 2.5,
+                "C": 1.49,
+                "CV": "1.49",
+                "G": 15,
+                "CE": 1
+              },
+              {
+                "T": 1,
+                "C": 1.5,
+                "CV": "1.5",
+                "G": 1
+              },
+              {
+                "T": 180,
+                "C": 1.54,
+                "CV": "1.54",
+                "G": 19
+              },
+              {
+                "T": 10,
+                "P": 3.5,
+                "C": 1.58,
+                "CV": "1.58",
+                "G": 17,
+                "CE": 1
+              },
+              {
+                "T": 3830,
+                "P": 1.25,
+                "C": 1.59,
+                "CV": "1.59",
+                "G": 2854,
+                "CE": 1
+              },
+              {
+                "T": 3828,
+                "P": 3.25,
+                "C": 1.7,
+                "CV": "1.7",
+                "G": 99,
+                "CE": 1
+              },
+              {
+                "T": 3827,
+                "P": 3.25,
+                "C": 1.94,
+                "CV": "1.94",
+                "G": 99,
+                "CE": 1
+              },
+              {
+                "T": 3829,
+                "P": -1.25,
+                "C": 2.1,
+                "CV": "2.1",
+                "G": 2854,
+                "CE": 1
+              },
+              {
+                "T": 9,
+                "P": 3.5,
+                "C": 2.18,
+                "CV": "2.18",
+                "G": 17,
+                "CE": 1
+              },
+              {
+                "T": 6,
+                "C": 2.24,
+                "CV": "2.24",
+                "G": 8
+              },
+              {
+                "T": 181,
+                "C": 2.291,
+                "CV": "2.291",
+                "G": 19
+              },
+              {
+                "T": 7,
+                "P": -1.5,
+                "C": 2.35,
+                "CV": "2.35",
+                "G": 2,
+                "CE": 1
+              },
+              {
+                "T": 11,
+                "P": 2.5,
+                "C": 2.35,
+                "CV": "2.35",
+                "G": 15,
+                "CE": 1
+              },
+              {
+                "T": 14,
+                "P": 0.5,
+                "C": 2.8,
+                "CV": "2.8",
+                "G": 62,
+                "CE": 1
+              },
+              {
+                "T": 2,
+                "C": 4.1,
+                "CV": "4.1",
+                "G": 1
+              },
+              {
+                "T": 3,
+                "C": 5.1,
+                "CV": "5.1",
+                "G": 1
+              }
+            ]
+          }
+        }
+      ],
+      "basketballPick": {
+        "matchId": 781080632,
+        "sportId": 3,
+        "sportLabel": "Basketball",
+        "league": "Ligue adriatique",
+        "homeTeam": "Crvena Zvezda",
+        "awayTeam": "FMP",
+        "homeLogo": "https://v3.traincdn.com/sfiles/logo_teams/5073eee9a41d060fe913979aadc4e703.png",
+        "awayLogo": "https://v3.traincdn.com/sfiles/logo_teams/eb7eea7b6f103ea19d5abb15afdd6bbe.png",
+        "homeImages": [
+          "5073eee9a41d060fe913979aadc4e703.png"
+        ],
+        "awayImages": [
+          "eb7eea7b6f103ea19d5abb15afdd6bbe.png"
+        ],
+        "kickoffUnix": 1797768000,
+        "isLive": false,
+        "marketCategory": "Total Points",
+        "selection": "Moins de 173.5",
+        "odds": 1.87,
+        "confidence": 74,
+        "rationale": "En Ligue adriatique, les confrontations entre Crvena Zvezda et FMP privilégient souvent la rigueur défensive et le contrôle du tempo, rendant le seuil de 173.5 points relativement élevé.",
+        "rawMatch": {
+          "I": 781080632,
+          "SI": 3,
+          "SN": "Basketball",
+          "L": "Ligue adriatique",
+          "LE": "ABA League",
+          "O1": "Crvena Zvezda",
+          "O2": "FMP",
+          "O1E": "Crvena Zvezda",
+          "O2E": "FMP",
+          "O1IMG": [
+            "5073eee9a41d060fe913979aadc4e703.png"
+          ],
+          "O2IMG": [
+            "eb7eea7b6f103ea19d5abb15afdd6bbe.png"
+          ],
+          "S": 1797768000,
+          "WP": {
+            "P1": 0.9,
+            "P2": 0.1
+          },
+          "E": [
+            {
+              "T": 401,
+              "C": 1.014,
+              "CV": "1.014",
+              "G": 101
+            },
+            {
+              "T": 3653,
+              "C": 1.019,
+              "CV": "1.019",
+              "G": 2766
+            },
+            {
+              "T": 12,
+              "P": 96.5,
+              "C": 1.686,
+              "CV": "1.686",
+              "G": 15,
+              "CE": 1
+            },
+            {
+              "T": 13,
+              "P": 76.5,
+              "C": 1.707,
+              "CV": "1.707",
+              "G": 62,
+              "CE": 1
+            },
+            {
+              "T": 3828,
+              "P": 174.25,
+              "C": 1.717,
+              "CV": "1.717",
+              "G": 99,
+              "CE": 1
+            },
+            {
+              "T": 14,
+              "P": 76.5,
+              "C": 1.733,
+              "CV": "1.733",
+              "G": 62,
+              "CE": 1
+            },
+            {
+              "T": 11,
+              "P": 96.5,
+              "C": 1.76,
+              "CV": "1.76",
+              "G": 15,
+              "CE": 1
+            },
+            {
+              "T": 10,
+              "P": 173.5,
+              "C": 1.869,
+              "CV": "1.869",
+              "G": 17,
+              "CE": 1
+            },
+            {
+              "T": 8,
+              "P": 19.5,
+              "C": 1.899,
+              "CV": "1.899",
+              "G": 2,
+              "CE": 1
+            },
+            {
+              "T": 3827,
+              "P": 174.25,
+              "C": 1.913,
+              "CV": "1.913",
+              "G": 99,
+              "CE": 1
+            },
+            {
+              "T": 7,
+              "P": -19.5,
+              "C": 1.921,
+              "CV": "1.921",
+              "G": 2,
+              "CE": 1
+            },
+            {
+              "T": 9,
+              "P": 173.5,
+              "C": 1.952,
+              "CV": "1.952",
+              "G": 17,
+              "CE": 1
+            },
+            {
+              "T": 402,
+              "C": 9.3,
+              "CV": "9.3",
+              "G": 101
+            },
+            {
+              "T": 3655,
+              "C": 14.3,
+              "CV": "14.3",
+              "G": 2766
+            },
+            {
+              "T": 3654,
+              "C": 23,
+              "CV": "23",
               "G": 2766
             }
           ]
