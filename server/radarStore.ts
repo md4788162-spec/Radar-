@@ -8,7 +8,9 @@ import type { DetectedSignal } from './signalEngine.ts';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const PROJECT_ROOT = path.resolve(__dirname, '..');
-const DATA_DIR = path.join(PROJECT_ROOT, '.data');
+const DATA_DIR = process.env.VERCEL
+  ? '/tmp/radar-match-data'
+  : path.join(PROJECT_ROOT, '.data');
 const STORE_PATH = path.join(DATA_DIR, 'radar-store.json');
 
 // Precomputed SHA-256 hash of bootstrap VIP code (plaintext never stored in source)
@@ -772,8 +774,12 @@ let cachedFirebaseConfig: { projectId: string; firestoreDatabaseId: string } | n
 function getFirebaseConfig(): { projectId: string; firestoreDatabaseId: string } | null {
   if (cachedFirebaseConfig) return cachedFirebaseConfig;
   try {
-    const cfgPath = path.join(PROJECT_ROOT, 'firebase-applet-config.json');
-    if (fs.existsSync(cfgPath)) {
+    const candidates = [
+      path.join(PROJECT_ROOT, 'firebase-applet-config.json'),
+      path.join(process.cwd(), 'firebase-applet-config.json'),
+    ];
+    const cfgPath = candidates.find((p) => fs.existsSync(p));
+    if (cfgPath) {
       const cfg = JSON.parse(fs.readFileSync(cfgPath, 'utf-8')) as {
         projectId?: string;
         firestoreDatabaseId?: string;

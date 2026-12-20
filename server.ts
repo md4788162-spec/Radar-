@@ -90,6 +90,10 @@ import {
   type CouponMatchTiming,
 } from './server/couponService.ts';
 import { fetchFlashscoreMatchData } from './server/flashscoreService.ts';
+import {
+  generateSupportChatReply,
+  type SupportChatHistoryItem,
+} from './server/supportChatService.ts';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -1404,7 +1408,7 @@ async function resolveRequestContext(req: express.Request) {
   };
 }
 
-async function startServer() {
+export function createApiApp(): express.Express {
   const app = express();
   app.use(express.json({ limit: '8mb' }));
 
@@ -1961,6 +1965,67 @@ async function startServer() {
       const message = err instanceof Error ? err.message : 'Erreur analyse IA';
       const status = /quota|429/i.test(message) ? 429 : 422;
       res.status(status).json({ error: `Analyse IA indisponible : ${message}` });
+    }
+  });
+
+  // Client Assistant Chat endpoint for guiding users, troubleshooting, and inspecting screenshots
+  app.post('/api/support/chat', async (req, res) => {
+    try {
+      const ctx = await resolveRequestContext(req);
+      const quota = getFreeQuotaInfo(ctx.subjectId);
+      const payments = listPaymentsForViewer(ctx.subjectId, ctx.phoneKey);
+
+      const message = typeof req.body?.message === 'string' ? req.body.message : '';
+      const history = Array.isArray(req.body?.history)
+        ? (req.body.history as SupportChatHistoryItem[])
+        : [];
+      const activeTab = typeof req.body?.activeTab === 'string' ? req.body.activeTab : 'home';
+      const lang = String(req.body?.lang ?? 'fr').toLowerCase().trim();
+
+      let imageBase64: string | undefined;
+      let imageMimeType: string | undefined;
+      const rawImageDataUrl =
+        typeof req.body?.imageDataUrl === 'string' ? req.body.imageDataUrl.trim() : '';
+      if (rawImageDataUrl) {
+        const m = rawImageDataUrl.match(/^data:(image\/(?:png|jpeg|jpg|webp));base64,(.+)$/i);
+        if (m) {
+          imageMimeType = m[1].toLowerCase() === 'image/jpg' ? 'image/jpeg' : m[1].toLowerCase();
+          imageBase64 = m[2];
+        }
+      }
+
+      const freeQuotaText = ctx.isVip
+        ? 'Illimité (VIP actif)'
+        : `${quota.footballRemaining} Football + ${quota.basketballRemaining} Basket restants aujourd'hui`;
+
+      const result = await generateSupportChatReply({
+        message,
+        history,
+        imageBase64,
+        imageMimeType,
+        context: {
+          isVip: ctx.isVip,
+          vipExpiresAtMs: ctx.vip.expiresAtMs,
+          accountPhone: ctx.accountPhone,
+          userEmail: ctx.firebaseUser?.email ?? null,
+          freeQuotaText,
+          recentPayments: payments.slice(0, 4).map((p) => ({
+            ref: p.reference || p.refKey,
+            status: p.status,
+            amountFcfa: p.amountFcfa,
+            method: p.provider,
+            note: p.reviewNote || p.aiSummary,
+          })),
+          activeTab,
+          lang,
+        },
+      });
+
+      res.json(result);
+    } catch (err) {
+      const message =
+        err instanceof Error ? err.message : 'Erreur Assistant Client. Réessayez.';
+      res.status(422).json({ error: message });
     }
   });
 
@@ -2983,6 +3048,12 @@ async function startServer() {
     }
   );
 
+  return app;
+}
+
+async function startServer() {
+  const app = createApiApp();
+
   if (process.env.NODE_ENV !== 'production') {
     const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
@@ -3058,7 +3129,13 @@ async function startServer() {
   });
 }
 
-startServer().catch((err) => {
-  console.error('Failed to start server:', err);
-  process.exit(1);
-});
+const isServerlessRuntime = Boolean(
+  process.env.VERCEL || process.env.AWS_LAMBDA_FUNCTION_NAME
+);
+
+if (!isServerlessRuntime) {
+  startServer().catch((err) => {
+    console.error('Failed to start server:', err);
+    process.exit(1);
+  });
+}

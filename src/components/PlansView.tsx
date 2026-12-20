@@ -1,5 +1,6 @@
 import { useState, type ChangeEvent, type FormEvent } from 'react';
 import {
+  Bot,
   Check,
   Copy,
   Crown,
@@ -37,6 +38,7 @@ interface PlansViewProps {
     aiSummary: string;
   }) => Promise<void>;
   onOpenSettings?: () => void;
+  onOpenAssistant?: () => void;
   t: TranslationBundle;
 }
 
@@ -102,6 +104,7 @@ export function PlansView({
   onPaymentSubmitted,
   onSubmitFirestorePayment,
   onOpenSettings,
+  onOpenAssistant,
   t,
 }: PlansViewProps) {
   const [vipCode, setVipCode] = useState('');
@@ -710,6 +713,34 @@ export function PlansView({
               <span className="truncate">djinphassa7@gmail.com</span>
             </a>
           </div>
+
+          {onOpenAssistant && (
+            <button
+              type="button"
+              onClick={onOpenAssistant}
+              className="w-full flex items-center justify-between gap-3 px-4 py-3 rounded-xl bg-[#FBF4DE] hover:bg-[#F7EAC2] dark:bg-[#112240] dark:hover:bg-[#162C52] border border-amber-300/70 dark:border-amber-400/35 text-left transition-colors"
+            >
+              <div className="flex items-center gap-3 min-w-0">
+                <span className="w-9 h-9 rounded-full bg-amber-400 text-slate-950 flex items-center justify-center shrink-0 shadow-xs">
+                  <Bot className="w-4 h-4" aria-hidden="true" />
+                </span>
+                <div className="min-w-0">
+                  <div className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white flex items-center gap-2">
+                    <span>Assistant Client Chat</span>
+                    <span className="px-1.5 py-0.5 rounded-full bg-amber-500 text-slate-950 text-[9px] font-extrabold tracking-wide">
+                      BOT
+                    </span>
+                  </div>
+                  <p className="text-[11px] text-slate-600 dark:text-slate-300 truncate">
+                    Guider, résoudre vos problèmes VIP, PIN, paiements &amp; infos 24/7
+                  </p>
+                </div>
+              </div>
+              <span className="px-2.5 py-1 rounded-lg bg-amber-500 text-slate-950 text-[11px] font-bold shrink-0">
+                Ouvrir
+              </span>
+            </button>
+          )}
         </div>
       </div>
     </div>

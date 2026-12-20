@@ -34,6 +34,11 @@ export async function parseJsonSafe<T = Record<string, unknown>>(res: Response):
   try {
     return JSON.parse(trimmed) as T;
   } catch {
+    if (res.status === 404) {
+      throw new Error(
+        'Serveur API introuvable sur ce domaine (HTTP 404). Redéployez avec les routes /api configurées.'
+      );
+    }
     throw new Error(`Réponse serveur invalide (HTTP ${res.status}).`);
   }
 }
@@ -83,6 +88,11 @@ export async function parseResponseTextSafe<T = Record<string, unknown>>(
   try {
     return JSON.parse(trimmed) as T;
   } catch {
+    if (res.status === 404) {
+      throw new Error(
+        'Serveur API introuvable sur ce domaine (HTTP 404). Redéployez avec les routes /api configurées.'
+      );
+    }
     throw new Error(`Réponse serveur invalide (HTTP ${res.status}).`);
   }
 }

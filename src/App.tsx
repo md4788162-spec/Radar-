@@ -17,6 +17,7 @@ import {
 import {
   Activity,
   Bell,
+  Bot,
   Calendar,
   Clock,
   Crown,
@@ -51,6 +52,7 @@ import {
   getSnapshotsForVerification,
 } from './lib/analysisVerification';
 import { validateAndNormalizePhone } from '../shared/phoneValidation';
+import { ClientAssistantModal } from './components/ClientAssistantModal';
 import { CouponGeneratorView } from './components/CouponGeneratorView';
 import { FavoritesSummaryPanel } from './components/FavoritesSummaryPanel';
 import { FinishedDetailPanel } from './components/FinishedDetailPanel';
@@ -369,6 +371,7 @@ export default function App() {
   const [selectedFinishedGame, setSelectedFinishedGame] = useState<FinishedGameRaw | null>(null);
   const [finishedRefreshTick, setFinishedRefreshTick] = useState(0);
   const [standingsTarget, setStandingsTarget] = useState<LeagueStandingsTarget | null>(null);
+  const [assistantOpen, setAssistantOpen] = useState(false);
 
   // Firebase Auth & Firestore state
   const [authReady, setAuthReady] = useState<boolean>(false);
@@ -3237,6 +3240,7 @@ export default function App() {
             }}
             onSubmitFirestorePayment={handleSubmitFirestorePayment}
             onOpenSettings={() => setActiveTab('settings')}
+            onOpenAssistant={() => setAssistantOpen(true)}
             t={t}
           />
         )}
@@ -3313,6 +3317,32 @@ export default function App() {
         lang={lang}
         onClose={() => setStandingsTarget(null)}
         onSelectTeam={(teamName) => setSearchQuery(teamName)}
+      />
+
+      {!selectedMatch && !selectedFinishedGame && !assistantOpen && !standingsTarget && (
+        <button
+          type="button"
+          onClick={() => setAssistantOpen(true)}
+          aria-label="Ouvrir l'assistant client"
+          className="fixed bottom-20 md:bottom-5 right-4 z-30 inline-flex items-center gap-2 px-3.5 py-2.5 rounded-full bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-xs shadow-lg border border-amber-500/60 transition-transform active:scale-95"
+        >
+          <Bot className="w-4 h-4 shrink-0" aria-hidden="true" />
+          <span>Assistant</span>
+        </button>
+      )}
+
+      <ClientAssistantModal
+        open={assistantOpen}
+        onClose={() => setAssistantOpen(false)}
+        onNavigateTab={(tab) => setActiveTab(tab)}
+        activeTab={activeTab}
+        lang={lang}
+        authToken={effectiveAuthToken}
+        adminToken={phoneAdminToken}
+        vipToken={vipToken}
+        phoneToken={phoneToken}
+        accountPhone={accountPhone}
+        clientId={clientId}
       />
     </div>
   );
